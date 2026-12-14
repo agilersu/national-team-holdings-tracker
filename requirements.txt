@@ -1,0 +1,12 @@
+# 核心数据采集与处理
+requests>=2.31.0
+pandas>=2.0.0
+
+# 财经数据接口（用于获取ETF、指数等市场数据）
+akshare>=1.12.0
+
+# 可选：如果脚本涉及Excel/JSON/HTML解析或图表生成
+# openpyxl>=3.1.0
+# lxml>=4.9.0
+# beautifulsoup4>=4.12.0
+# matplotlib>=3.7.0
