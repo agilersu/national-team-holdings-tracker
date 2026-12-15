@@ -49,6 +49,51 @@ Codespaces 是 GitHub 提供的云端开发环境，本质上是运行在 GitHub
 
 注意：Codespaces 对个人账户有免费额度（每月一定核时），对于运行一次数据采集脚本来说完全足够。
 
+#### 操作方式
+
+在 Codespaces 里运行完 collect_data.py 后，要查看更新后的信息，核心逻辑是：脚本会更新 data.json 文件，而看板 dashboard.html 正是读取这个文件来渲染图表的。所以，你只需要在 Codespaces 里用正确的方式“重新打开” dashboard.html 即可。
+
+🖥️ 在 Codespaces 中预览看板的几种方法
+Codespaces 本质上是云端 VS Code，它提供了多种预览静态 HTML 的方式，你可以任选一种：
+
+方法一：使用内置的 “Live Preview” 扩展（最推荐）
+这是最顺畅的方式，预览窗口会直接内嵌在编辑器里，并且支持实时刷新。
+
+在 Codespaces 左侧的活动栏点击 Extensions（扩展）图标（四个小方块）。
+
+搜索 Live Preview（由 Microsoft 提供），点击安装。
+
+在左侧文件树中，右键点击 dashboard.html，选择 Show Preview（或点击编辑器右上角出现的预览图标）。
+预览窗口会立刻加载更新后的 data.json，你应该能看到最新的图表。如果没变化，在预览窗口里刷新一下即可。
+
+方法二：使用 “Live Server” 扩展（适合在完整浏览器标签页中查看）
+如果你更喜欢在完整的浏览器标签页里调试，这个方法很合适。
+
+同样在 Extensions 中搜索并安装 Live Server（由 Ritwick Dey 提供）。
+
+右键点击 dashboard.html，选择 Open with Live Server。
+Codespaces 会自动检测到服务（通常在 5500 端口），并弹窗提示 “Open in Browser”，点击后就会在一个新的标签页中打开看板。
+
+方法三：使用终端启动一个简易服务器（无需安装扩展）
+这是最轻量的方法，直接在终端里操作。
+在 Codespaces 的终端（Terminal）中，输入以下命令启动一个 Python 内置的 HTTP 服务器：
+
+bash
+python3 -m http.server 8000
+然后，Codespaces 会自动转发 8000 端口，并在右下角弹出提示，提供一个可点击的链接。点击该链接，然后在打开的页面地址后加上 /dashboard.html 即可访问。
+
+💾 一个重要的提醒：如何保存更新后的数据
+你在 Codespaces 里运行脚本所更新的 data.json，默认只存在于这个临时的云端环境中。一旦 Codespaces 会话结束或超时，这些更改就会丢失。
+
+如果你希望更新后的数据能永久保存下来（比如让 GitHub Pages 也能显示最新数据），你需要在 Codespaces 的终端里执行 Git 提交和推送：
+
+bash
+git add data.json
+git commit -m "更新国家队持仓数据"
+git push
+这样，更新后的 data.json 就会被推送到你的 GitHub 仓库，从而持久化保存。
+
+
 ### 方案二：Binder（第三方，无需 GitHub 账户设置）
 Binder 是一个开源服务，可以将任何 GitHub 仓库转换为一个可交互的计算环境，点击一个按钮即可在浏览器中运行代码。
 
