@@ -96,6 +96,11 @@ git commit -m "更新国家队持仓数据"
 git push
 这样，更新后的 data.json 就会被推送到你的 GitHub 仓库，从而持久化保存。
 
+### 💎 总结
+只想看图表：用 GitHub Pages，配置一次即可获得一个永久的看板链接。
+
+想运行脚本更新数据：用 GitHub Codespaces，在浏览器里的 VS Code 终端中执行 python collect_data.py，这是最贴近你“在 GitHub 里运行”想法的方案。
+
 
 ### 方案二：Binder（第三方，无需 GitHub 账户设置）
 Binder 是一个开源服务，可以将任何 GitHub 仓库转换为一个可交互的计算环境，点击一个按钮即可在浏览器中运行代码。
@@ -105,15 +110,10 @@ Binder 是一个开源服务，可以将任何 GitHub 仓库转换为一个可�
 
 也可以将你的 Binder 链接中的 mybinder.org 替换为 gesis.mybinder.org，然后重新访问：
 
-text
+
 https://gesis.mybinder.org/v2/gh/agilersu/national-team-holdings-tracker/main
 
 这是 mybinder.org 官方推荐的备用节点之一，如果主站有问题，镜像站通常能正常构建和连接。
 提示：Binder 要求仓库中存在 requirements.txt 来声明 Python 依赖，否则环境可能缺少必要的库。
-
-### 💎 总结
-只想看图表：用 GitHub Pages，配置一次即可获得一个永久的看板链接。
-
-想运行脚本更新数据：用 GitHub Codespaces，在浏览器里的 VS Code 终端中执行 python collect_data.py，这是最贴近你“在 GitHub 里运行”想法的方案。
 
 
