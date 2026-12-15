@@ -56,7 +56,7 @@ Codespaces 是 GitHub 提供的云端开发环境，本质上是运行在 GitHub
 🖥️ 在 Codespaces 中预览看板的几种方法
 Codespaces 本质上是云端 VS Code，它提供了多种预览静态 HTML 的方式，你可以任选一种：
 
-方法一：使用内置的 “Live Preview” 扩展（最推荐）
+##### 方法一：使用内置的 “Live Preview” 扩展（最推荐）
 这是最顺畅的方式，预览窗口会直接内嵌在编辑器里，并且支持实时刷新。
 
 在 Codespaces 左侧的活动栏点击 Extensions（扩展）图标（四个小方块）。
@@ -66,7 +66,8 @@ Codespaces 本质上是云端 VS Code，它提供了多种预览静态 HTML 的�
 在左侧文件树中，右键点击 dashboard.html，选择 Show Preview（或点击编辑器右上角出现的预览图标）。
 预览窗口会立刻加载更新后的 data.json，你应该能看到最新的图表。如果没变化，在预览窗口里刷新一下即可。
 
-方法二：使用 “Live Server” 扩展（适合在完整浏览器标签页中查看）
+
+##### 方法二：使用 “Live Server” 扩展（适合在完整浏览器标签页中查看）
 如果你更喜欢在完整的浏览器标签页里调试，这个方法很合适。
 
 同样在 Extensions 中搜索并安装 Live Server（由 Ritwick Dey 提供）。
@@ -74,12 +75,14 @@ Codespaces 本质上是云端 VS Code，它提供了多种预览静态 HTML 的�
 右键点击 dashboard.html，选择 Open with Live Server。
 Codespaces 会自动检测到服务（通常在 5500 端口），并弹窗提示 “Open in Browser”，点击后就会在一个新的标签页中打开看板。
 
-方法三：使用终端启动一个简易服务器（无需安装扩展）
+
+##### 方法三：使用终端启动一个简易服务器（无需安装扩展）
 这是最轻量的方法，直接在终端里操作。
 在 Codespaces 的终端（Terminal）中，输入以下命令启动一个 Python 内置的 HTTP 服务器：
 
 bash
-python3 -m http.server 8000
+- ` python3 -m http.server 8000 `
+- 
 然后，Codespaces 会自动转发 8000 端口，并在右下角弹出提示，提供一个可点击的链接。点击该链接，然后在打开的页面地址后加上 /dashboard.html 即可访问。
 
 💾 一个重要的提醒：如何保存更新后的数据
