@@ -102,6 +102,13 @@ Binder 是一个开源服务，可以将任何 GitHub 仓库转换为一个可�
 
 使用方式：你可以在浏览器中访问 https://mybinder.org/v2/gh/agilersu/national-team-holdings-tracker/main，Binder 会自动拉取你的仓库并构建环境。启动后，你会进入一个 Jupyter 界面，可以打开终端或新建 Notebook 来运行 collect_data.py。
 
+
+也可以将你的 Binder 链接中的 mybinder.org 替换为 gesis.mybinder.org，然后重新访问：
+
+text
+https://gesis.mybinder.org/v2/gh/agilersu/national-team-holdings-tracker/main
+
+这是 mybinder.org 官方推荐的备用节点之一，如果主站有问题，镜像站通常能正常构建和连接。
 提示：Binder 要求仓库中存在 requirements.txt 来声明 Python 依赖，否则环境可能缺少必要的库。
 
 ### 💎 总结
