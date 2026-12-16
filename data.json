@@ -2,7 +2,7 @@
   "meta": {
     "title": "国家队持仓实时追踪分析",
     "version": "2.6",
-    "update_time": "2026-12-16 08:19:54",
+    "update_time": "2026-12-16 19:19:08",
     "data_period": "2026中报 + 腾讯财经实时行情",
     "data_integrity_note": "持仓数据基于2026中报十大流通股东核实(通达信)，行情数据为腾讯财经实时接口，持仓市值=中报持股数×实时价格（估算值）",
     "data_warning": "持仓数据已更新至2026中报(通达信十大流通股东核实)，剔除国家队退出前十的标的(茅台/海康/长电/广核/紫光国微/海通/同仁堂/上海机场/恒瑞医药/国泰君安)，修正多只标的持仓团队与比例；行情数据每日更新",
@@ -19628,8 +19628,8 @@
       "price": 4.071,
       "change_pct": 0.15,
       "amount_wan": 392704.0,
-      "shares_yi": 599.32,
-      "total_value_yi": 2439.83,
+      "shares_yi": 600.37,
+      "total_value_yi": 2444.11,
       "turnover_pct": 1.61,
       "volume_ratio": 1.14,
       "amplitude": 1.28,
@@ -19638,10 +19638,10 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 233.77,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 365.55,
-      "shares_change_pct": 156.37,
+      "shares_change_yi": 366.6,
+      "shares_change_pct": 156.82,
       "avg_20d_change_yi": 3.4485,
-      "change_multiple": 106.0,
+      "change_multiple": 106.3,
       "turnover_ratio_pct": 1.61
     },
     {
@@ -19656,8 +19656,8 @@
       "price": 3.958,
       "change_pct": 0.18,
       "amount_wan": 103606.0,
-      "shares_yi": 335.99,
-      "total_value_yi": 1329.85,
+      "shares_yi": 337.13,
+      "total_value_yi": 1334.36,
       "turnover_pct": 0.78,
       "volume_ratio": 1.39,
       "amplitude": 1.29,
@@ -19666,10 +19666,10 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 113.53,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 222.46,
-      "shares_change_pct": 195.95,
+      "shares_change_yi": 223.6,
+      "shares_change_pct": 196.95,
       "avg_20d_change_yi": 1.0265,
-      "change_multiple": 216.7,
+      "change_multiple": 217.8,
       "turnover_ratio_pct": 0.78
     },
     {
@@ -19684,8 +19684,8 @@
       "price": 4.25,
       "change_pct": 0.19,
       "amount_wan": 48158.0,
-      "shares_yi": 234.7,
-      "total_value_yi": 997.47,
+      "shares_yi": 234.55,
+      "total_value_yi": 996.84,
       "turnover_pct": 0.48,
       "volume_ratio": 1.37,
       "amplitude": 1.3,
@@ -19694,10 +19694,10 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 83.85,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 150.85,
-      "shares_change_pct": 179.9,
+      "shares_change_yi": 150.7,
+      "shares_change_pct": 179.73,
       "avg_20d_change_yi": 0.807,
-      "change_multiple": 186.9,
+      "change_multiple": 186.7,
       "turnover_ratio_pct": 0.48
     },
     {
@@ -19740,8 +19740,8 @@
       "price": 2.846,
       "change_pct": 0.0,
       "amount_wan": 117912.0,
-      "shares_yi": 250.06,
-      "total_value_yi": 711.67,
+      "shares_yi": 250.07,
+      "total_value_yi": 711.7,
       "turnover_pct": 1.66,
       "volume_ratio": 0.79,
       "amplitude": 0.95,
@@ -19750,8 +19750,8 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 68.11,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 181.95,
-      "shares_change_pct": 267.14,
+      "shares_change_yi": 181.96,
+      "shares_change_pct": 267.16,
       "avg_20d_change_yi": 1.0345,
       "change_multiple": 175.9,
       "turnover_ratio_pct": 1.66
@@ -19796,9 +19796,9 @@
       "price": 6.614,
       "change_pct": 0.21,
       "amount_wan": 349998.0,
-      "shares_yi": 145.63,
-      "total_value_yi": 963.2,
-      "turnover_pct": 3.63,
+      "shares_yi": 147.99,
+      "total_value_yi": 978.81,
+      "turnover_pct": 3.57,
       "volume_ratio": 1.01,
       "amplitude": 2.17,
       "high_52w": 6.691,
@@ -19806,11 +19806,11 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 52.19,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 93.44,
-      "shares_change_pct": 179.04,
+      "shares_change_yi": 95.8,
+      "shares_change_pct": 183.56,
       "avg_20d_change_yi": 0.8355,
-      "change_multiple": 111.8,
-      "turnover_ratio_pct": 3.63
+      "change_multiple": 114.7,
+      "turnover_ratio_pct": 3.58
     },
     {
       "code": "512500",
@@ -19824,9 +19824,9 @@
       "price": 3.745,
       "change_pct": 0.11,
       "amount_wan": 70453.0,
-      "shares_yi": 20.64,
-      "total_value_yi": 77.3,
-      "turnover_pct": 9.1,
+      "shares_yi": 21.4,
+      "total_value_yi": 80.14,
+      "turnover_pct": 8.78,
       "volume_ratio": 1.49,
       "amplitude": 2.09,
       "high_52w": 3.788,
@@ -19834,11 +19834,11 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 17.5,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 3.14,
-      "shares_change_pct": 17.94,
+      "shares_change_yi": 3.9,
+      "shares_change_pct": 22.29,
       "avg_20d_change_yi": 0.225,
-      "change_multiple": 14.0,
-      "turnover_ratio_pct": 9.11
+      "change_multiple": 17.3,
+      "turnover_ratio_pct": 8.79
     },
     {
       "code": "512100",
@@ -19852,9 +19852,9 @@
       "price": 2.528,
       "change_pct": -0.04,
       "amount_wan": 387090.0,
-      "shares_yi": 326.95,
-      "total_value_yi": 826.53,
-      "turnover_pct": 4.68,
+      "shares_yi": 333.37,
+      "total_value_yi": 842.76,
+      "turnover_pct": 4.59,
       "volume_ratio": 0.9,
       "amplitude": 2.49,
       "high_52w": 2.56,
@@ -19862,11 +19862,11 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 65.57,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 261.38,
-      "shares_change_pct": 398.63,
+      "shares_change_yi": 267.8,
+      "shares_change_pct": 408.42,
       "avg_20d_change_yi": 4.4625,
-      "change_multiple": 58.6,
-      "turnover_ratio_pct": 4.68
+      "change_multiple": 60.0,
+      "turnover_ratio_pct": 4.59
     },
     {
       "code": "159845",
@@ -19964,9 +19964,9 @@
       "price": 1.372,
       "change_pct": -0.15,
       "amount_wan": 698624.0,
-      "shares_yi": 698.18,
-      "total_value_yi": 957.9,
-      "turnover_pct": 7.26,
+      "shares_yi": 723.35,
+      "total_value_yi": 992.44,
+      "turnover_pct": 7.01,
       "volume_ratio": 1.04,
       "amplitude": 3.71,
       "high_52w": 1.404,
@@ -19974,11 +19974,11 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 256.25,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 441.93,
-      "shares_change_pct": 172.46,
+      "shares_change_yi": 467.1,
+      "shares_change_pct": 182.28,
       "avg_20d_change_yi": 2.2695,
-      "change_multiple": 194.7,
-      "turnover_ratio_pct": 7.29
+      "change_multiple": 205.8,
+      "turnover_ratio_pct": 7.04
     },
     {
       "code": "159901",
@@ -20020,9 +20020,9 @@
       "price": 2.59,
       "change_pct": -0.04,
       "amount_wan": 561717.0,
-      "shares_yi": 60.61,
-      "total_value_yi": 156.98,
-      "turnover_pct": 35.75,
+      "shares_yi": 75.85,
+      "total_value_yi": 196.45,
+      "turnover_pct": 28.57,
       "volume_ratio": 1.8,
       "amplitude": 2.43,
       "high_52w": 2.623,
@@ -20030,11 +20030,11 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 18.75,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 41.86,
-      "shares_change_pct": 223.25,
+      "shares_change_yi": 57.1,
+      "shares_change_pct": 304.53,
       "avg_20d_change_yi": 6.26,
-      "change_multiple": 6.7,
-      "turnover_ratio_pct": 35.78
+      "change_multiple": 9.1,
+      "turnover_ratio_pct": 28.59
     },
     {
       "code": "563360",
@@ -20048,9 +20048,9 @@
       "price": 1.092,
       "change_pct": 0.0,
       "amount_wan": 575384.0,
-      "shares_yi": 374.51,
-      "total_value_yi": 408.96,
-      "turnover_pct": 14.06,
+      "shares_yi": 372.29,
+      "total_value_yi": 406.54,
+      "turnover_pct": 14.14,
       "volume_ratio": 1.01,
       "amplitude": 1.56,
       "high_52w": 1.1,
@@ -20058,11 +20058,11 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 312.89,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 61.62,
-      "shares_change_pct": 19.69,
+      "shares_change_yi": 59.4,
+      "shares_change_pct": 18.98,
       "avg_20d_change_yi": 6.15,
-      "change_multiple": 10.0,
-      "turnover_ratio_pct": 14.07
+      "change_multiple": 9.7,
+      "turnover_ratio_pct": 14.15
     },
     {
       "code": "159338",
@@ -20104,9 +20104,9 @@
       "price": 1.032,
       "change_pct": 0.1,
       "amount_wan": 121517.0,
-      "shares_yi": 171.83,
-      "total_value_yi": 177.33,
-      "turnover_pct": 6.86,
+      "shares_yi": 172.73,
+      "total_value_yi": 178.26,
+      "turnover_pct": 6.82,
       "volume_ratio": 1.27,
       "amplitude": 1.55,
       "high_52w": 1.039,
@@ -20114,11 +20114,11 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 164.78,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 7.05,
-      "shares_change_pct": 4.28,
+      "shares_change_yi": 7.95,
+      "shares_change_pct": 4.82,
       "avg_20d_change_yi": 3.78,
-      "change_multiple": 1.9,
-      "turnover_ratio_pct": 6.85
+      "change_multiple": 2.1,
+      "turnover_ratio_pct": 6.82
     },
     {
       "code": "159351",
@@ -20160,9 +20160,9 @@
       "price": 1.002,
       "change_pct": 0.2,
       "amount_wan": 6325.0,
-      "shares_yi": 26.33,
-      "total_value_yi": 26.38,
-      "turnover_pct": 2.4,
+      "shares_yi": 25.97,
+      "total_value_yi": 26.02,
+      "turnover_pct": 2.43,
       "volume_ratio": 1.87,
       "amplitude": 1.3,
       "high_52w": 1.006,
@@ -20170,11 +20170,11 @@
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 25.4,
       "prev_date": "2026-09-06",
-      "shares_change_yi": 0.93,
-      "shares_change_pct": 3.66,
+      "shares_change_yi": 0.57,
+      "shares_change_pct": 2.24,
       "avg_20d_change_yi": 0.54,
-      "change_multiple": 1.7,
-      "turnover_ratio_pct": 2.4
+      "change_multiple": 1.1,
+      "turnover_ratio_pct": 2.43
     },
     {
       "code": "159852",
@@ -20236,18 +20236,18 @@
   "etf_signals": [
     {
       "level": "alert",
-      "title": "沪深300ETF华泰柏瑞今日106.0倍量申购",
-      "detail": "沪深300ETF华泰柏瑞份额+365.55亿份（+156.37%），是近20日均值的106.0倍"
+      "title": "沪深300ETF华泰柏瑞今日106.3倍量申购",
+      "detail": "沪深300ETF华泰柏瑞份额+366.60亿份（+156.82%），是近20日均值的106.3倍"
     },
     {
       "level": "alert",
-      "title": "沪深300ETF易方达今日216.7倍量申购",
-      "detail": "沪深300ETF易方达份额+222.46亿份（+195.95%），是近20日均值的216.7倍"
+      "title": "沪深300ETF易方达今日217.8倍量申购",
+      "detail": "沪深300ETF易方达份额+223.60亿份（+196.95%），是近20日均值的217.8倍"
     },
     {
       "level": "alert",
-      "title": "沪深300ETF华夏今日186.9倍量申购",
-      "detail": "沪深300ETF华夏份额+150.85亿份（+179.90%），是近20日均值的186.9倍"
+      "title": "沪深300ETF华夏今日186.7倍量申购",
+      "detail": "沪深300ETF华夏份额+150.70亿份（+179.73%），是近20日均值的186.7倍"
     },
     {
       "level": "alert",
@@ -20257,22 +20257,22 @@
     {
       "level": "alert",
       "title": "上证50ETF华夏今日175.9倍量申购",
-      "detail": "上证50ETF华夏份额+181.95亿份（+267.14%），是近20日均值的175.9倍"
+      "detail": "上证50ETF华夏份额+181.96亿份（+267.16%），是近20日均值的175.9倍"
     },
     {
       "level": "alert",
-      "title": "中证500ETF南方今日111.8倍量申购",
-      "detail": "中证500ETF南方份额+93.44亿份（+179.04%），是近20日均值的111.8倍"
+      "title": "中证500ETF南方今日114.7倍量申购",
+      "detail": "中证500ETF南方份额+95.80亿份（+183.56%），是近20日均值的114.7倍"
     },
     {
       "level": "alert",
-      "title": "中证500ETF华夏今日14.0倍量申购",
-      "detail": "中证500ETF华夏份额+3.14亿份（+17.94%），是近20日均值的14.0倍"
+      "title": "中证500ETF华夏今日17.3倍量申购",
+      "detail": "中证500ETF华夏份额+3.90亿份（+22.29%），是近20日均值的17.3倍"
     },
     {
       "level": "alert",
-      "title": "中证1000ETF南方今日58.6倍量申购",
-      "detail": "中证1000ETF南方份额+261.38亿份（+398.63%），是近20日均值的58.6倍"
+      "title": "中证1000ETF南方今日60.0倍量申购",
+      "detail": "中证1000ETF南方份额+267.80亿份（+408.42%），是近20日均值的60.0倍"
     },
     {
       "level": "alert",
@@ -20286,8 +20286,8 @@
     },
     {
       "level": "alert",
-      "title": "科创50ETF易方达今日194.7倍量申购",
-      "detail": "科创50ETF易方达份额+441.93亿份（+172.46%），是近20日均值的194.7倍"
+      "title": "科创50ETF易方达今日205.8倍量申购",
+      "detail": "科创50ETF易方达份额+467.10亿份（+182.28%），是近20日均值的205.8倍"
     },
     {
       "level": "alert",
@@ -20296,13 +20296,13 @@
     },
     {
       "level": "alert",
-      "title": "中证1000ETF广发今日6.7倍量申购",
-      "detail": "中证1000ETF广发份额+41.86亿份（+223.25%），是近20日均值的6.7倍"
+      "title": "中证1000ETF广发今日9.1倍量申购",
+      "detail": "中证1000ETF广发份额+57.10亿份（+304.53%），是近20日均值的9.1倍"
     },
     {
       "level": "alert",
-      "title": "A500ETF华泰柏瑞今日10.0倍量申购",
-      "detail": "A500ETF华泰柏瑞份额+61.62亿份（+19.69%），是近20日均值的10.0倍"
+      "title": "A500ETF华泰柏瑞今日9.7倍量申购",
+      "detail": "A500ETF华泰柏瑞份额+59.40亿份（+18.98%），是近20日均值的9.7倍"
     },
     {
       "level": "alert",
@@ -20326,13 +20326,13 @@
     },
     {
       "level": "alert",
-      "title": "中证500ETF华夏今日换手9.1%",
-      "detail": "中证500ETF华夏(512500)今日成交额7亿，占规模9.1%，交投异常活跃"
+      "title": "中证500ETF华夏今日换手8.8%",
+      "detail": "中证500ETF华夏(512500)今日成交额7亿，占规模8.8%，交投异常活跃"
     },
     {
       "level": "alert",
-      "title": "中证1000ETF南方今日换手4.7%",
-      "detail": "中证1000ETF南方(512100)今日成交额39亿，占规模4.7%，交投异常活跃"
+      "title": "中证1000ETF南方今日换手4.6%",
+      "detail": "中证1000ETF南方(512100)今日成交额39亿，占规模4.6%，交投异常活跃"
     },
     {
       "level": "alert",
@@ -20351,8 +20351,8 @@
     },
     {
       "level": "alert",
-      "title": "科创50ETF易方达今日换手7.3%",
-      "detail": "科创50ETF易方达(588080)今日成交额70亿，占规模7.3%，交投异常活跃"
+      "title": "科创50ETF易方达今日换手7.0%",
+      "detail": "科创50ETF易方达(588080)今日成交额70亿，占规模7.0%，交投异常活跃"
     },
     {
       "level": "alert",
@@ -20361,13 +20361,13 @@
     },
     {
       "level": "alert",
-      "title": "中证1000ETF广发今日换手35.8%",
-      "detail": "中证1000ETF广发(560010)今日成交额56亿，占规模35.8%，交投异常活跃"
+      "title": "中证1000ETF广发今日换手28.6%",
+      "detail": "中证1000ETF广发(560010)今日成交额56亿，占规模28.6%，交投异常活跃"
     },
     {
       "level": "alert",
-      "title": "A500ETF华泰柏瑞今日换手14.1%",
-      "detail": "A500ETF华泰柏瑞(563360)今日成交额58亿，占规模14.1%，交投异常活跃"
+      "title": "A500ETF华泰柏瑞今日换手14.2%",
+      "detail": "A500ETF华泰柏瑞(563360)今日成交额58亿，占规模14.2%，交投异常活跃"
     },
     {
       "level": "alert",
@@ -20376,8 +20376,8 @@
     },
     {
       "level": "alert",
-      "title": "A500ETF华夏今日换手6.9%",
-      "detail": "A500ETF华夏(512050)今日成交额12亿，占规模6.9%，交投异常活跃"
+      "title": "A500ETF华夏今日换手6.8%",
+      "detail": "A500ETF华夏(512050)今日成交额12亿，占规模6.8%，交投异常活跃"
     },
     {
       "level": "alert",
@@ -20390,7 +20390,7 @@
       "detail": "软件ETF嘉实(159852)今日成交额3亿，占规模3.6%，交投异常活跃"
     }
   ],
-  "etf_total_value_yi": 12321.33,
+  "etf_total_value_yi": 12436.36,
   "etf_history_trend": {
     "510300": {
       "name": "沪深300ETF华泰柏瑞",
@@ -20451,7 +20451,7 @@
         234.81,
         233.77,
         233.77,
-        599.32
+        600.37
       ]
     },
     "510310": {
@@ -20513,7 +20513,7 @@
         114.59,
         113.53,
         113.53,
-        335.99
+        337.13
       ]
     },
     "510330": {
@@ -20575,7 +20575,7 @@
         83.78,
         83.85,
         83.85,
-        234.7
+        234.55
       ]
     },
     "159919": {
@@ -20699,7 +20699,7 @@
         73.26,
         68.11,
         68.11,
-        250.06
+        250.07
       ]
     },
     "510180": {
@@ -20823,7 +20823,7 @@
         50.51,
         52.19,
         52.19,
-        145.63
+        147.99
       ]
     },
     "512500": {
@@ -20885,7 +20885,7 @@
         18.23,
         17.5,
         17.5,
-        20.64
+        21.4
       ]
     },
     "512100": {
@@ -20947,7 +20947,7 @@
         65.71,
         65.57,
         65.57,
-        326.95
+        333.37
       ]
     },
     "159845": {
@@ -21157,7 +21157,7 @@
         246.32,
         256.25,
         256.25,
-        698.18
+        723.35
       ]
     },
     "159901": {
@@ -21205,7 +21205,7 @@
         18.71,
         18.75,
         18.75,
-        60.61
+        75.85
       ]
     },
     "563360": {
@@ -21229,7 +21229,7 @@
         315.38,
         312.89,
         312.89,
-        374.51
+        372.29
       ]
     },
     "159338": {
@@ -21277,7 +21277,7 @@
         163.76,
         164.78,
         164.78,
-        171.83
+        172.73
       ]
     },
     "159351": {
@@ -21325,7 +21325,7 @@
         25.19,
         25.4,
         25.4,
-        26.33
+        25.97
       ]
     },
     "159852": {
@@ -29817,6 +29817,13 @@
         "big": -2094960640.0,
         "medium": -7930331136.0,
         "small": -805842944.0
+      },
+      "2026-12-16": {
+        "main": -6989463552.0,
+        "super_big": 11408637952.0,
+        "big": -4419174400.0,
+        "medium": -4775866368.0,
+        "small": -2213597184.0
       }
     },
     "fund_flow_sz": {
@@ -30246,6 +30253,13 @@
         "big": -3177639936.0,
         "medium": -8409702400.0,
         "small": -1162941952.0
+      },
+      "2026-12-16": {
+        "main": 2342154240.0,
+        "super_big": 7432572928.0,
+        "big": -9774723072.0,
+        "medium": -4268064768.0,
+        "small": 6610219008.0
       }
     },
     "margin_balance": {
@@ -30288,10 +30302,10 @@
         }
       ]
     },
-    "accumulated_small": -69889991.78,
+    "accumulated_small": -70111351.5,
     "formula_note": "资金流量指标 = 股指 + 两融余额 - 超大单 - 大单（参考:预测高科）",
-    "accumulated_small_days": 121,
-    "accumulated_small_note": "沪市小单净额按 121 个交易日累计（单位：万元）"
+    "accumulated_small_days": 122,
+    "accumulated_small_note": "沪市小单净额按 122 个交易日累计（单位：万元）"
   },
   "main_force_flow": {
     "trade_date": "2026-09-04",
