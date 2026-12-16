@@ -117,3 +117,18 @@ https://gesis.mybinder.org/v2/gh/agilersu/national-team-holdings-tracker/main
 提示：Binder 要求仓库中存在 requirements.txt 来声明 Python 依赖，否则环境可能缺少必要的库。
 
 
+## 每日自动运行并刷新数据
+已经通过github/workflows/ update-data.yml 文件每日自动下载刷新数据
+一个补充检查点：确认 Pages 已正确配置
+如果你刷新看板后数据一直没变，除了等待，还可以检查一下 GitHub Pages 的设置：进入仓库 Settings → Pages，确认 Source 选择的是 Deploy from a branch，分支是你的主分支（如 main），文件夹是 / (root)。保存后，GitHub 会自动重新部署，部署完成后再刷新看板即可。
+
+✅ 正确的查看方法：使用 GitHub Pages 链接
+要看到渲染后的看板，你需要使用 GitHub Pages 为仓库生成的专属网址。这个网址的格式通常是：
+
+text
+https://<你的GitHub用户名>.github.io/<仓库名>/dashboard.html
+根据你之前的信息，你的看板地址应该是：
+
+text
+
+https://agilersu.github.io/national-team-holdings-tracker/dashboard.html
