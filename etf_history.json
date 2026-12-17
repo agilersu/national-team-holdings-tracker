@@ -1736,5 +1736,117 @@
       "total_value_yi": 62.68,
       "price": 0.536
     }
+  },
+  "2026-12-17": {
+    "510300": {
+      "shares_yi": 607.22,
+      "total_value_yi": 2470.78,
+      "price": 4.069
+    },
+    "510310": {
+      "shares_yi": 337.02,
+      "total_value_yi": 1331.9,
+      "price": 3.952
+    },
+    "510330": {
+      "shares_yi": 234.44,
+      "total_value_yi": 994.26,
+      "price": 4.241
+    },
+    "159919": {
+      "shares_yi": 213.36,
+      "total_value_yi": 905.71,
+      "price": 4.245
+    },
+    "510050": {
+      "shares_yi": 249.76,
+      "total_value_yi": 709.57,
+      "price": 2.841
+    },
+    "510180": {
+      "shares_yi": 44.66,
+      "total_value_yi": 163.72,
+      "price": 3.666
+    },
+    "510500": {
+      "shares_yi": 147.47,
+      "total_value_yi": 971.09,
+      "price": 6.585
+    },
+    "512500": {
+      "shares_yi": 22.92,
+      "total_value_yi": 85.42,
+      "price": 3.727
+    },
+    "512100": {
+      "shares_yi": 330.11,
+      "total_value_yi": 835.51,
+      "price": 2.531
+    },
+    "159845": {
+      "shares_yi": 31.74,
+      "total_value_yi": 82.46,
+      "price": 2.598
+    },
+    "159915": {
+      "shares_yi": 626.54,
+      "total_value_yi": 1493.04,
+      "price": 2.383
+    },
+    "159977": {
+      "shares_yi": 69.76,
+      "total_value_yi": 86.29,
+      "price": 1.237
+    },
+    "588080": {
+      "shares_yi": 747.56,
+      "total_value_yi": 1025.65,
+      "price": 1.372
+    },
+    "159901": {
+      "shares_yi": 12.09,
+      "total_value_yi": 33.16,
+      "price": 2.743
+    },
+    "560010": {
+      "shares_yi": 76.25,
+      "total_value_yi": 198.02,
+      "price": 2.597
+    },
+    "563360": {
+      "shares_yi": 371.72,
+      "total_value_yi": 405.55,
+      "price": 1.091
+    },
+    "159338": {
+      "shares_yi": 254.06,
+      "total_value_yi": 262.7,
+      "price": 1.034
+    },
+    "512050": {
+      "shares_yi": 171.95,
+      "total_value_yi": 177.28,
+      "price": 1.031
+    },
+    "159351": {
+      "shares_yi": 83.06,
+      "total_value_yi": 85.14,
+      "price": 1.025
+    },
+    "560510": {
+      "shares_yi": 25.97,
+      "total_value_yi": 25.97,
+      "price": 1.0
+    },
+    "159852": {
+      "shares_yi": 135.83,
+      "total_value_yi": 83.13,
+      "price": 0.612
+    },
+    "159865": {
+      "shares_yi": 117.03,
+      "total_value_yi": 62.96,
+      "price": 0.538
+    }
   }
 }
