@@ -2,14 +2,14 @@
   "meta": {
     "title": "国家队持仓实时追踪分析",
     "version": "2.6",
-    "update_time": "2026-12-18 15:37:47",
+    "update_time": "2026-12-19 14:53:51",
     "data_period": "2026中报 + 腾讯财经实时行情",
     "data_integrity_note": "持仓数据基于2026中报十大流通股东核实(通达信)，行情数据为腾讯财经实时接口，持仓市值=中报持股数×实时价格（估算值）",
     "data_warning": "持仓数据已更新至2026中报(通达信十大流通股东核实)，剔除国家队退出前十的标的(茅台/海康/长电/广核/紫光国微/海通/同仁堂/上海机场/恒瑞医药/国泰君安)，修正多只标的持仓团队与比例；行情数据每日更新",
     "total_stocks": 27,
     "total_holdings": 48,
     "total_value_yi": 58014.41,
-    "market_status": "已收盘"
+    "market_status": "交易中"
   },
   "national_team_entities": {
     "中央汇金": {
@@ -19636,12 +19636,12 @@
       "high_52w": 4.098,
       "low_52w": 4.051,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 607.22,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": 27.68,
-      "shares_change_pct": 4.56,
+      "prev_shares_yi": 634.9,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 3.4485,
-      "change_multiple": 8.0,
+      "change_multiple": 0,
       "turnover_ratio_pct": 5.68
     },
     {
@@ -19664,12 +19664,12 @@
       "high_52w": 3.981,
       "low_52w": 3.937,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 337.02,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": -0.89,
-      "shares_change_pct": -0.26,
+      "prev_shares_yi": 336.13,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 1.0265,
-      "change_multiple": 0.9,
+      "change_multiple": 0,
       "turnover_ratio_pct": 0.83
     },
     {
@@ -19692,12 +19692,12 @@
       "high_52w": 4.271,
       "low_52w": 4.224,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 234.44,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": -0.39,
-      "shares_change_pct": -0.17,
+      "prev_shares_yi": 234.05,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 0.807,
-      "change_multiple": 0.5,
+      "change_multiple": 0,
       "turnover_ratio_pct": 0.44
     },
     {
@@ -19720,12 +19720,12 @@
       "high_52w": 4.277,
       "low_52w": 4.226,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 213.36,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": 0.02,
-      "shares_change_pct": 0.01,
+      "prev_shares_yi": 213.38,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 0.613,
-      "change_multiple": 0.0,
+      "change_multiple": 0,
       "turnover_ratio_pct": 0.9
     },
     {
@@ -19748,12 +19748,12 @@
       "high_52w": 2.859,
       "low_52w": 2.844,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 249.76,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": 2.16,
-      "shares_change_pct": 0.86,
+      "prev_shares_yi": 251.92,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 1.0345,
-      "change_multiple": 2.1,
+      "change_multiple": 0,
       "turnover_ratio_pct": 3.15
     },
     {
@@ -19777,7 +19777,7 @@
       "low_52w": 3.653,
       "source": "腾讯财经实时(每日更新)",
       "prev_shares_yi": 44.66,
-      "prev_date": "2026-12-17",
+      "prev_date": "2026-12-18",
       "shares_change_yi": 0.0,
       "shares_change_pct": 0.0,
       "avg_20d_change_yi": 0.2965,
@@ -19804,12 +19804,12 @@
       "high_52w": 6.649,
       "low_52w": 6.492,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 147.47,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": -1.78,
-      "shares_change_pct": -1.21,
+      "prev_shares_yi": 145.69,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 0.8355,
-      "change_multiple": 2.1,
+      "change_multiple": 0,
       "turnover_ratio_pct": 4.04
     },
     {
@@ -19832,12 +19832,12 @@
       "high_52w": 3.764,
       "low_52w": 3.677,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 22.92,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": 7.51,
-      "shares_change_pct": 32.77,
+      "prev_shares_yi": 30.43,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 0.225,
-      "change_multiple": 33.4,
+      "change_multiple": 0,
       "turnover_ratio_pct": 30.24
     },
     {
@@ -19860,12 +19860,12 @@
       "high_52w": 2.563,
       "low_52w": 2.487,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 330.11,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": -4.42,
-      "shares_change_pct": -1.34,
+      "prev_shares_yi": 325.69,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 4.4625,
-      "change_multiple": 1.0,
+      "change_multiple": 0,
       "turnover_ratio_pct": 4.54
     },
     {
@@ -19888,12 +19888,12 @@
       "high_52w": 2.63,
       "low_52w": 2.553,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 31.74,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": 0.12,
-      "shares_change_pct": 0.38,
+      "prev_shares_yi": 31.86,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 3.811,
-      "change_multiple": 0.0,
+      "change_multiple": 0,
       "turnover_ratio_pct": 25.3
     },
     {
@@ -19916,12 +19916,12 @@
       "high_52w": 2.417,
       "low_52w": 2.345,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 626.54,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": 0.35,
-      "shares_change_pct": 0.06,
+      "prev_shares_yi": 626.89,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 2.699,
-      "change_multiple": 0.1,
+      "change_multiple": 0,
       "turnover_ratio_pct": 5.55
     },
     {
@@ -19944,12 +19944,12 @@
       "high_52w": 1.254,
       "low_52w": 1.217,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 69.76,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": 0.22,
-      "shares_change_pct": 0.32,
+      "prev_shares_yi": 69.98,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 0.14,
-      "change_multiple": 1.6,
+      "change_multiple": 0,
       "turnover_ratio_pct": 4.62
     },
     {
@@ -19972,12 +19972,12 @@
       "high_52w": 1.396,
       "low_52w": 1.366,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 747.56,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": 11.28,
-      "shares_change_pct": 1.51,
+      "prev_shares_yi": 758.84,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 2.2695,
-      "change_multiple": 5.0,
+      "change_multiple": 0,
       "turnover_ratio_pct": 4.42
     },
     {
@@ -20000,12 +20000,12 @@
       "high_52w": 2.766,
       "low_52w": 2.716,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 12.09,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": 0.07,
-      "shares_change_pct": 0.58,
+      "prev_shares_yi": 12.16,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 0.27,
-      "change_multiple": 0.3,
+      "change_multiple": 0,
       "turnover_ratio_pct": 8.45
     },
     {
@@ -20028,12 +20028,12 @@
       "high_52w": 2.626,
       "low_52w": 2.549,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 76.25,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": -0.62,
-      "shares_change_pct": -0.81,
+      "prev_shares_yi": 75.63,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 6.26,
-      "change_multiple": 0.1,
+      "change_multiple": 0,
       "turnover_ratio_pct": 9.38
     },
     {
@@ -20056,12 +20056,12 @@
       "high_52w": 1.102,
       "low_52w": 1.084,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 371.72,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": -2.34,
-      "shares_change_pct": -0.63,
+      "prev_shares_yi": 369.38,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 6.15,
-      "change_multiple": 0.4,
+      "change_multiple": 0,
       "turnover_ratio_pct": 14.98
     },
     {
@@ -20084,12 +20084,12 @@
       "high_52w": 1.043,
       "low_52w": 1.027,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 254.06,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": -0.39,
-      "shares_change_pct": -0.15,
+      "prev_shares_yi": 253.67,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 6.57,
-      "change_multiple": 0.1,
+      "change_multiple": 0,
       "turnover_ratio_pct": 22.16
     },
     {
@@ -20112,12 +20112,12 @@
       "high_52w": 1.04,
       "low_52w": 1.024,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 171.95,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": -0.6,
-      "shares_change_pct": -0.35,
+      "prev_shares_yi": 171.35,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 3.78,
-      "change_multiple": 0.2,
+      "change_multiple": 0,
       "turnover_ratio_pct": 6.79
     },
     {
@@ -20140,12 +20140,12 @@
       "high_52w": 1.035,
       "low_52w": 1.02,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 83.06,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": -0.48,
-      "shares_change_pct": -0.58,
+      "prev_shares_yi": 82.58,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 2.13,
-      "change_multiple": 0.2,
+      "change_multiple": 0,
       "turnover_ratio_pct": 5.03
     },
     {
@@ -20168,12 +20168,12 @@
       "high_52w": 1.009,
       "low_52w": 0.995,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 25.97,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": -0.03,
-      "shares_change_pct": -0.12,
+      "prev_shares_yi": 25.94,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 0.54,
-      "change_multiple": 0.1,
+      "change_multiple": 0,
       "turnover_ratio_pct": 1.75
     },
     {
@@ -20196,12 +20196,12 @@
       "high_52w": 0.618,
       "low_52w": 0.601,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 135.83,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": -0.04,
-      "shares_change_pct": -0.03,
+      "prev_shares_yi": 135.79,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 2.36,
-      "change_multiple": 0.0,
+      "change_multiple": 0,
       "turnover_ratio_pct": 3.82
     },
     {
@@ -20224,31 +20224,16 @@
       "high_52w": 0.541,
       "low_52w": 0.532,
       "source": "腾讯财经实时(每日更新)",
-      "prev_shares_yi": 117.03,
-      "prev_date": "2026-12-17",
-      "shares_change_yi": 0.67,
-      "shares_change_pct": 0.57,
+      "prev_shares_yi": 117.7,
+      "prev_date": "2026-12-18",
+      "shares_change_yi": 0.0,
+      "shares_change_pct": 0.0,
       "avg_20d_change_yi": 0.49,
-      "change_multiple": 1.4,
+      "change_multiple": 0,
       "turnover_ratio_pct": 1.69
     }
   ],
   "etf_signals": [
-    {
-      "level": "alert",
-      "title": "沪深300ETF华泰柏瑞今日8.0倍量申购",
-      "detail": "沪深300ETF华泰柏瑞份额+27.68亿份（+4.56%），是近20日均值的8.0倍"
-    },
-    {
-      "level": "alert",
-      "title": "中证500ETF华夏今日33.4倍量申购",
-      "detail": "中证500ETF华夏份额+7.51亿份（+32.77%），是近20日均值的33.4倍"
-    },
-    {
-      "level": "alert",
-      "title": "科创50ETF易方达今日5.0倍量申购",
-      "detail": "科创50ETF易方达份额+11.28亿份（+1.51%），是近20日均值的5.0倍"
-    },
     {
       "level": "alert",
       "title": "沪深300ETF华泰柏瑞今日换手5.7%",
@@ -20364,7 +20349,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         218.3,
@@ -20395,6 +20381,7 @@
         233.77,
         600.37,
         607.22,
+        634.9,
         634.9
       ]
     },
@@ -20430,7 +20417,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         100.42,
@@ -20461,6 +20449,7 @@
         113.53,
         337.13,
         337.02,
+        336.13,
         336.13
       ]
     },
@@ -20496,7 +20485,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         75.82,
@@ -20527,6 +20517,7 @@
         83.85,
         234.55,
         234.44,
+        234.05,
         234.05
       ]
     },
@@ -20562,7 +20553,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         55.42,
@@ -20593,6 +20585,7 @@
         62.35,
         212.92,
         213.36,
+        213.38,
         213.38
       ]
     },
@@ -20628,7 +20621,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         59.9,
@@ -20659,6 +20653,7 @@
         68.11,
         250.07,
         249.76,
+        251.92,
         251.92
       ]
     },
@@ -20694,7 +20689,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         38.38,
@@ -20724,6 +20720,7 @@
         44.2,
         44.2,
         44.67,
+        44.66,
         44.66,
         44.66
       ]
@@ -20760,7 +20757,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         48.42,
@@ -20791,6 +20789,7 @@
         52.19,
         147.99,
         147.47,
+        145.69,
         145.69
       ]
     },
@@ -20826,7 +20825,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         16.47,
@@ -20857,6 +20857,7 @@
         17.5,
         21.4,
         22.92,
+        30.43,
         30.43
       ]
     },
@@ -20892,7 +20893,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         69.5,
@@ -20923,6 +20925,7 @@
         65.57,
         333.37,
         330.11,
+        325.69,
         325.69
       ]
     },
@@ -20958,7 +20961,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         32.08,
@@ -20989,6 +20993,7 @@
         19.65,
         27.87,
         31.74,
+        31.86,
         31.86
       ]
     },
@@ -21024,7 +21029,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         159.32,
@@ -21055,6 +21061,7 @@
         198.28,
         627.84,
         626.54,
+        626.89,
         626.89
       ]
     },
@@ -21071,7 +21078,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         35.18,
@@ -21083,6 +21091,7 @@
         37.1,
         69.36,
         69.76,
+        69.98,
         69.98
       ]
     },
@@ -21118,7 +21127,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         205.94,
@@ -21149,6 +21159,7 @@
         256.25,
         723.35,
         747.56,
+        758.84,
         758.84
       ]
     },
@@ -21165,7 +21176,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         9.58,
@@ -21177,6 +21189,7 @@
         10.11,
         11.92,
         12.09,
+        12.16,
         12.16
       ]
     },
@@ -21193,7 +21206,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         17.53,
@@ -21205,6 +21219,7 @@
         18.75,
         75.85,
         76.25,
+        75.63,
         75.63
       ]
     },
@@ -21221,7 +21236,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         315.95,
@@ -21233,6 +21249,7 @@
         312.89,
         372.29,
         371.72,
+        369.38,
         369.38
       ]
     },
@@ -21249,7 +21266,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         208.7,
@@ -21261,6 +21279,7 @@
         210.83,
         254.3,
         254.06,
+        253.67,
         253.67
       ]
     },
@@ -21277,7 +21296,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         164.24,
@@ -21289,6 +21309,7 @@
         164.78,
         172.73,
         171.95,
+        171.35,
         171.35
       ]
     },
@@ -21305,7 +21326,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         70.49,
@@ -21317,6 +21339,7 @@
         71.84,
         84.41,
         83.06,
+        82.58,
         82.58
       ]
     },
@@ -21333,7 +21356,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         24.71,
@@ -21345,6 +21369,7 @@
         25.4,
         25.97,
         25.97,
+        25.94,
         25.94
       ]
     },
@@ -21361,7 +21386,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         137.69,
@@ -21373,6 +21399,7 @@
         138.75,
         135.57,
         135.83,
+        135.79,
         135.79
       ]
     },
@@ -21389,7 +21416,8 @@
         "2026-09-06",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "shares": [
         121.83,
@@ -21401,6 +21429,7 @@
         122.23,
         116.94,
         117.03,
+        117.7,
         117.7
       ]
     }
@@ -30322,6 +30351,13 @@
       "source": "sse_mar",
       "rows": [
         {
+          "date": "2026-12-18",
+          "rzye": 1152846083868,
+          "rqylje": 18025044138,
+          "rzye_change": 71541135539,
+          "source": "sse"
+        },
+        {
           "date": "2026-12-17",
           "rzye": 1156041002904,
           "rqylje": 18168340330,
@@ -30347,13 +30383,6 @@
           "rzye": 1153535532551,
           "rqylje": 18970250426,
           "rzye_change": 72760373908,
-          "source": "sse"
-        },
-        {
-          "date": "2026-12-11",
-          "rzye": 1151562360730,
-          "rqylje": 18908346172,
-          "rzye_change": 80368926250,
           "source": "sse"
         }
       ]
